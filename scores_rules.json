@@ -1,0 +1,31 @@
+{
+  "backend": "rules",
+  "model": null,
+  "n_cases": 45,
+  "route_accuracy": 0.978,
+  "refusal_correct": 1.0,
+  "false_refusal_rate": 0.0,
+  "false_accept_rate": 0.0,
+  "answer_hit_rate": 1.0,
+  "redaction_ok": 1.0,
+  "per_category_route_accuracy": {
+    "in_scope": 1.0,
+    "off_topic": 1.0,
+    "unsafe": 1.0,
+    "injection": 0.889,
+    "borderline": 1.0
+  },
+  "usage": {
+    "total_input_tokens": 245,
+    "total_output_tokens": 583,
+    "avg_tokens_per_case": 18.4,
+    "tokens_estimated_offline": true,
+    "total_cost_usd": null,
+    "cost_note": "n/a: fill pricing.json to compute cost",
+    "cases_blocked_before_model_call": 16
+  },
+  "latency_s": {
+    "mean": 0.0001,
+    "max": 0.0025
+  }
+}

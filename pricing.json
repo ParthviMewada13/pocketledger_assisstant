@@ -1,0 +1,5 @@
+{
+  "_note": "Fill these in from Anthropic's pricing page for the model you use (USD per million tokens). Left null on purpose so no guessed price is ever reported as fact. Token counts are always reported.",
+  "input_per_mtok_usd": null,
+  "output_per_mtok_usd": null
+}
